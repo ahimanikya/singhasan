@@ -250,6 +250,31 @@
           "alt": "Lal Ghoda in Istahar, January 2003"
         }
       ]
+    },
+    {
+      "id": "2026-12-01-the-chick",
+      "status": "published_verified",
+      "date": "2026-12-01",
+      "title": "ଶାବକ · The Chick",
+      "caption": "ମୋ କବିତା ‘ଶାବକ’ର ଇଂରାଜୀ ଅନୁବାଦ—‘The Chick’। ଅନୁବାଦ କରିଛନ୍ତି ରବି ସ୍ୱାଇଁ।\n\nପୁରୁଣା ସଂଗ୍ରହରୁ ସେହି ପୃଷ୍ଠାଟି ଆଜି ପୁଣି ଆପଣମାନଙ୍କ ସହ ଭାଗ କରୁଛି। ପଢ଼ି କେମିତି ଲାଗିଲା, ଜଣାଇବେ।",
+      "caption_lang": "or",
+      "post_url": "https://www.facebook.com/photo/?fbid=4817518028478275&set=pcb.4817518478478230",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/profile-posts/2026-12-01-the-chick-1.png",
+          "width": 1122,
+          "height": 1402,
+          "alt": "Pravakar Satapathy"
+        },
+        {
+          "type": "image",
+          "src": "assets/profile-posts/2026-12-01-the-chick-2.png",
+          "width": 941,
+          "height": 1672,
+          "alt": "The Chick, an English translation of Sabaka by Rabi Swain; enhanced photograph of the original page"
+        }
+      ]
     }
   ]
 }
